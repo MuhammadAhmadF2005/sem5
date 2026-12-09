@@ -1,0 +1,17 @@
+Assignment: Lab 10
+Course: CS342 Lab
+
+--- INSTRUCTIONS ---
+
+Read and thoroughly understand the material provided on pages 25–26.
+
+Complete Task 21: Advanced Practice Tasks, on page 45 and 46 (Task 7- Task 11).
+
+Submission Requirements:
+Submit only one PDF file.
+
+The PDF must contain your solutions and corresponding screenshots of the outputs.
+
+Ensure that all screenshots are clear and readable.
+
+Write your Name and Registration Number on the first page.
