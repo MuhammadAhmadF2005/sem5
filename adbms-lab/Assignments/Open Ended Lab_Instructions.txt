@@ -1,0 +1,27 @@
+Assignment: Open Ended Lab
+Course: adbms-lab
+
+--- INSTRUCTIONS ---
+
+OEL Submission Instructions:
+Submit your completed OEL as a single ZIP folder containing:
+Project Report (PDF): Include the organization background, problem statement, objectives, system design, ER diagram, implementation details, testing results, and conclusion.
+
+PostgreSQL Files: SQL scripts for database creation, tables, sample data, advanced queries, functions, procedures, triggers, indexes, and security configurations.
+
+MongoDB Files: Collection structures, sample documents, CRUD operations, aggregation pipelines, and schema validation.
+
+Django Application: Complete project source code, database connectivity, implemented features, and requirements.txt.
+
+Important Instructions:
+All implementation and testing screenshots must be included in the Project Report (PDF) under relevant sections. Do not submit screenshots separately.
+
+Name your ZIP folder RegNo_Name.zip.
+
+Ensure all scripts and source code are properly organized and executable.
+
+PostgreSQL, MongoDB, and Django integration is mandatory.
+
+Be prepared to demonstrate your working application and explain your implementation during the viva.
+
+Incomplete or non-functional implementations will be penalized.
