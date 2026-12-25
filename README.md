@@ -12,6 +12,7 @@ This repository contains academic coursework, lecture materials, assignments, an
 | **CS325** | Software Engineering | Focuses on software lifecycle models, requirements engineering, architectural design patterns, and agile engineering practices. | `CS325 Software Engineering CS-Sec-FALL 2026/` |
 | **CS342 / CS342L** | Advanced Database Management Systems & Lab | Explores advanced query processing, transaction management, indexing structures, and practical database administration. | `CS342 Advance DBMS Fall 2026/`<br>`CS342 Lab/` |
 | **CS351 / CS351L** | Artificial Intelligence & Lab | Examines core AI algorithms and machine learning foundations including supervised learning, probabilistic modeling, and evaluation metrics. | `CS351 - B34/`<br>`CS351L/` |
+link to notes drive by Dr. A.I.S : https://drive.google.com/drive/folders/1vdhW8bwO0aUszaj1nvDlyZkeDRnnZAV_|
 | **ES341** | Numerical Analysis | Covers numerical approximations, root-finding techniques, systems of linear equations, numerical calculus, and error analysis. | `ES341 Fall26/` |
 | **CS391** | Entrepreneurship & Technology Commercialization | Studies venture creation, innovation ideation, business model development, and commercialization strategies for tech startups. | `FA26 - CS391 - C/` |
 
